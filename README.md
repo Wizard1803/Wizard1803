@@ -9,8 +9,9 @@ penetration testing. My approach is hands-on — I've built full-stack
 web applications and I apply that knowledge to understand how real
 systems get compromised.
 
-Currently preparing for the Port Swigger BSCP certification to formalize
-and deepen my pentesting skills. And further HTB CPTS is also in bucketlist of mine.
+Currently deepening networking concepts through Cisco Packet Tracer Simulations
+and learning through hands-on labs from HTB and THM, 
+further preparing for HTB CPTS to formalize and deepen my pentesting skills. 
 
 Open to penetration testing internship opportunities —
 web applications, Active Directory, and internal network assessments.
@@ -48,14 +49,16 @@ web applications, Active Directory, and internal network assessments.
 
 ## Projects
 
-### Password Analyzer
+### Hashtrace
 > CLI tool that analyzes password strength using mathematical entropy,
 > HaveIBeenPwned API breach lookup, mutation detection, and wordlist
 > matching — because "weak" or "strong" tells you nothing useful.
 
 **The Problem:** Common password tools give a label without explaining
 *why* a password is weak or whether it's already been compromised in
-real breaches. This tool gives you the full picture.
+real breaches. An attacker can usually get access through brute forcing
+the possible passwords. This tool is made keeping in mind to check if the 
+password is strong enough and some measures to make a strong Password.
 
 **Current Features (v1):**
 Entropy scoring • Charset detection • RockYou wordlist check •
@@ -67,15 +70,7 @@ Password improvement suggestions → Flask/Next.js web UI
 
 **Stack:** Python • HaveIBeenPwned API • RockYou Wordlist
 
-[View Repository →](https://github.com/Wizard1803/Password-analyzer)
-
-### 🔍 Port Scanner
-> Scans a target IP across a defined port range, identifying open ports
-> and their associated service names — supports both CLI and web UI modes.
-
-**Stack:** Python
-
-[View Repository →](https://github.com/Wizard1803/Port-Scanner)
+[View Repository →](https://github.com/Wizard1803/Hashtrace)
 
 
 ## Certifications
