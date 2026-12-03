@@ -74,6 +74,12 @@ Learning: &nbsp;&nbsp;&nbsp; Networking fundamentals, web app pentesting & Activ
 Studying for: &nbsp; HTB Certified Penetration Testing Specialist  
 Looking for: &nbsp; Network Security Internships, Penetration testing internship — web apps & AD environments  
 
+- **Building:** **Wraith**, an API exploitation framework for the OWASP API Security Top 10 (shadow API discovery, BOLA, mass assignment)
+
+- **Learning by doing:** Working through the HTB CPTS path and HackTheBox and TryHackMe labs, reading pentesting research and blogs, and backing it all with networking fundamentals in Cisco Packet Tracer. AD Home Lab on Azure, and Juice Shop, DVWA on Docker are the favourite playground. Sometimes I end up to build my own things to break them.
+
+- **Looking for:** Penetration testing and red team internships.
+
 
 ## Profiles
 
