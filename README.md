@@ -4,55 +4,36 @@ I build things and break things — hunting for my first red team internship.
 • HackTheBox | TryHackMe 
 
 ## About Me
-I'm a final-year CSE student focused on offensive security and
-penetration testing. My approach is hands-on — I've built full-stack
-web applications and I apply that knowledge to understand how real
-systems get compromised.
+Final-year Computer Science & Engineering student focused on offensive security and penetration testing. 
 
-Currently deepening networking concepts through Cisco Packet Tracer Simulations
-and learning through hands-on labs from HTB and THM, 
-further preparing for HTB CPTS to formalize and deepen my pentesting skills. 
+My approach is hands-on — Currently deepening networking fundamentals through Cisco Packet Tracer simulations 
+and sharpening practical skills through HackTheBox and TryHackMe labs, while working toward 
+the HTB CPTS certification to formalize my methodology. 
 
-Open to penetration testing internship opportunities —
-web applications, Active Directory, and internal network assessments.
+Sometimes I build real systems and apply that understanding to identify how they get compromised.
 
-## Skills 
+## TECHNICAL SKILLS
 
-<div align="center">Languages & Scripting:</div>  
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,js,java,bash" />
-  </a>
-</p>
+Networking: OSI Model, TCP/IP, IPv4 Addressing, Subnetting (CIDR/VLSM), ARP, DNS, DHCP, ICMP, TCP/UDP, VLANs, Trunk Ports (802.1Q), Static Routing, Inter-VLAN Routing
 
-<div align="center">Web Development:</div>  
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,react,mysql,tailwind" />
-  </a>
-</p>
+Network Analysis: Wireshark, Tcpdump, Netcat, Ping, Traceroute, Packet Capture & Traffic Analysis
 
-<div align="center">Security and Tools:</div>  
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kali,linux,git,github" />
-  </a>
-</p>
+Security: Web Application Security, Vulnerability Assessment, Port Scanning, Service Enumeration, Password Cracking & Hash Analysis, Network Reconnaissance
 
-<div align="center"><b>IDEs & Editors</b></div>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,vim,idea" />
-  </a>
-</p>
+Offensive Tools: Nmap, Metasploit, Hydra, Netcat, hashcat, John the Ripper, SQLMap
 
+Platforms & Tools: Kali Linux, Linux, Git, GitHub, Cisco Packet Tracer, Cloudflare, Render
+
+Languages: Python, JavaScript (Node.js)
+
+Development: Node.js, Express, MongoDB, Python (httpx, asyncio), Docker, JWT, REST APIs, Cloudinary
 
 ## Projects
 
 ### Hashtrace
 > CLI tool that analyzes password strength using mathematical entropy,
 > HaveIBeenPwned API breach lookup, mutation detection, and wordlist
-> matching — because "weak" or "strong" tells you nothing useful.
+> matching — because ordinary analyser's "weak" or "strong" tells you nothing useful.
 
 **The Problem:** Common password tools give a label without explaining
 *why* a password is weak or whether it's already been compromised in
@@ -60,13 +41,16 @@ real breaches. An attacker can usually get access through brute forcing
 the possible passwords. This tool is made keeping in mind to check if the 
 password is strong enough and some measures to make a strong Password.
 
-**Current Features (v1):**
-Entropy scoring • Charset detection • RockYou wordlist check •
-HaveIBeenPwned API • Mutation detection • Repeating char detection •
-Weakness analysis
+**Current Features (v3):**
+- Scores password strength using mathematical entropy, RockYou wordlist matching (14M+ passwords),
+  and mutation detection to surface real-world crackability — not just policy compliance
+- Breach lookup via HaveIBeenPwned API k-anonymity model against 800M+ compromised credentials
+- Four-tier time-to-crack estimation across threat models: online throttled, offline slow hash,
+  offline fast hash, and GPU cluster — quantum tier explicitly excluded as empirically unsound
+- Detects keyboard walks, leet-speak normalization, and date pattern embeddings as structural weakness signals
+- Rich colored CLI output via the `rich` library for readable, analyst-friendly reporting
 
-**Roadmap:** Time-to-crack estimation → Leet speak detection →
-Password improvement suggestions → Flask/Next.js web UI
+**Roadmap:** Non-Tech User Friendly UI --> Flask/Next.js web UI
 
 **Stack:** Python • HaveIBeenPwned API • RockYou Wordlist
 
@@ -78,8 +62,8 @@ Password improvement suggestions → Flask/Next.js web UI
 | Certification | Issuer | Status |
 |---|---|---|
 | Computer Networks and Internet Protocol | NPTEL — IIT Kharagpur | Completed |
-| Burp Suite Certified Practitioner (BSCP) | PortSwigger | In Progress |
-| HTB Certified Penetration Testing Specialist (CPTS) | Hack The Box | Up Next |
+| Introduction to Internet of Things | NPTEL - IIT Kharagpur | Completed |
+| HTB Certified Penetration Testing Specialist (CPTS) | Hack The Box | In Progress |
 | Oracle Cloud Infrastructure Foundations Associate | Oracle | 2024 |
 
 
@@ -87,8 +71,8 @@ Password improvement suggestions → Flask/Next.js web UI
 
 Working on: &nbsp; Recon automation tool in Python + open source contributions  
 Learning: &nbsp;&nbsp;&nbsp; Networking fundamentals, web app pentesting & Active Directory attacks  
-Studying for: &nbsp;Burp Suite Certified Practitioner (BSCP)  
-Looking for: &nbsp; Penetration testing internship — web apps & AD environments  
+Studying for: &nbsp; HTB Certified Penetration Testing Specialist  
+Looking for: &nbsp; Network Security Internships, Penetration testing internship — web apps & AD environments  
 
 
 ## Profiles
